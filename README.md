@@ -141,7 +141,7 @@ captcha-nextjs/
 
  ---
 
- # Author / Contact
- # - GitHub: https://github.com/morza76
+ ## Author / Contact
+  GitHub: https://github.com/morza76
  
- # Thank you — if this project helped you, please consider starring the repo.
+  Thank you — if this project helped you, please consider starring the repo.
