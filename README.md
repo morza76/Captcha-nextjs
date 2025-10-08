@@ -1,12 +1,3 @@
-<<<README.md>>>
-🛡️ Captcha in Next.js 14 (App Router)
-#
-## 🌍 Languages
-- [🇬🇧 English](#-captcha-in-nextjs-14-app-router-en)
-- [🇮🇷 فارسی](#-کپچا-در-نکست-جی‌اس-۱۴-app-router-fa)
-
----
-
 # 🛡️ Captcha in Next.js 14 (App Router) (EN)
 
  This project demonstrates how to implement **Captcha** in **Next.js 14 (App Router)** with two different storage approaches:
@@ -150,31 +141,7 @@ captcha-nextjs/
 
  ---
 
- ## 📝 License
- MIT License. Feel free to use in your projects.
-
- ---
-
- # کپچا در نکست جی‌اس ۱۴ (App Router) (FA)
-
- این پروژه یک نمونه کامل برای پیاده‌سازی **کپچا (Captcha)** در فریمورک **Next.js 14 (App Router)** است.  
- هدف اصلی پروژه، ایجاد یک کپچای امن و ساده با دو روش مختلف ذخیره‌سازی است:
-
- 1. **Redis (با استفاده از Upstash Redis)**
- 2. **File System (ذخیره به صورت فایل روی سرور، بدون نیاز به دیتابیس خارجی)**
-
- ---
-
- ## 🚀 ویژگی‌ها
- - تولید کپچا به صورت **SVG** (بدون نیاز به ذخیره تصویر جداگانه)  
- - شامل **خطوط و نویز تصادفی** برای سخت‌تر شدن شناسایی خودکار  
- - ذخیره کپچا فقط برای **۲ دقیقه** (TTL = 120s)  
- - اعتبارسنجی یکبار مصرف (پس از مصرف حذف می‌شود)  
- - امکان انتخاب بین دو روش ذخیره‌سازی: **Redis** یا **File System**
-
- ---
-
- ## 📂 ساختار پوشه‌ها
- (فارسی بقیه بخش‌ها می‌تونه مشابه انگلیسی ادامه پیدا کنه)
-
- <<<END>>>
+ # Author / Contact
+ # - GitHub: https://github.com/morza76
+ 
+ # Thank you — if this project helped you, please consider starring the repo.
